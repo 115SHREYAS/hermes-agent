@@ -1,0 +1,15 @@
+
+ RUN  v4.1.12 apps/desktop
+
+(node:37240) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:10912) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:31972) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+ Test Files  9 passed (9)
+      Tests  155 passed (155)
+   Start at  19:58:36
+   Duration  140.01s (transform 105.36s, setup 2.96s, import 222.20s, tests 28.00s, environment 16.77s)
+

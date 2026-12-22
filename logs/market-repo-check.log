@@ -1,0 +1,9 @@
+
+=== ty (ok) ===
+ty gate: skipped vs 84a781747b21: no surviving changed files (ty: changed files only; importers are judged by CI's full ty)
+
+=== health (ok) ===
+code health: 12 files vs 84a781747b21: 0 blocking, 0 advisory (6.3s)
+
+scripts/check: 10 checks, ok
+scripts/check: 15 skipped, nothing they judge changed (footguns, detached-spawns, install-root, config-writers, config-readers, dotenv-readers, profile-create-entry, tool-discovery, packaged-imports, os-marker-fakes, agents-md, dockerfile-downloads, lazy-deps, backend-imports, ruff); --full runs every check on the whole tree

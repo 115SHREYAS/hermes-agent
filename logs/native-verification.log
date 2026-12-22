@@ -1,0 +1,21 @@
+Hermes #155775 | temporary profile | Settings > Help and advanced > Plugins > daily-notes
+Keep this terminal open. Quit the test window to finish. No account is needed.
+Starting the Windows desktop app in an isolated profile.
+Native runtime win32 x64 44.12.1
+Native window opened
+daily-notes { raw: 0, links: 1 }
+{
+  text: 'Daily notes\nSetup guide',
+  weight: '600',
+  lineBreak: true,
+  overflow: 0
+}
+daily-sample { raw: 0, links: 1 }
+{
+  text: 'Sample notes\nSetup guide',
+  weight: '600',
+  lineBreak: true,
+  overflow: 0
+}
+Navigation, link, inline code, save, and reload passed.
+Test profile removed.
